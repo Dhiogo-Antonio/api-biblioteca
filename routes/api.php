@@ -20,7 +20,7 @@ if ($request[1] !== 'livros') {
                 $controller->listarLivro($id);
             } else {
                 $controller->listarTodosOsLivros();
-            }
+            }   
             break;
         case 'POST':
             $controller->criarLivro();
